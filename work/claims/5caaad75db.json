@@ -1,0 +1,84 @@
+{
+  "claims": [
+    {
+      "attribute": "trial",
+      "value": "7",
+      "quote": "ログインで7日間無料",
+      "applies_to": "product",
+      "condition": "",
+      "note": "Appears in a launch announcement banner; the FAQ on the same page says there is no trial."
+    },
+    {
+      "attribute": "trial",
+      "value": "none",
+      "quote": "quiga.ioで遊べるゲームは無料で、支払い・定期購入・体験期間はありません。",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "renewal",
+      "value": "none",
+      "quote": "quiga.ioで遊べるゲームは無料で、支払い・定期購入・体験期間はありません。",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "どの端末でも51言語で遊べ",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "51 言語、いつでも切り替え可能",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "Quiga は 51 言語に対応しています。",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "yes",
+      "quote": "ゲーム画面の下に広告が 1 つ",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "yes",
+      "quote": "広告があるから、ここのゲームはすべて無料でいられます。",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "yes",
+      "quote": "はい。ゲーム画面の下の別枠に広告が表示されることがあります。",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "ゲームの前や途中に動画広告はなく、ゲームの中に広告が紛れ込むこともありません。",
+      "applies_to": "product",
+      "condition": "Only before or during a round and inside the game itself; a banner ad below the game screen is still shown.",
+      "note": ""
+    }
+  ]
+}

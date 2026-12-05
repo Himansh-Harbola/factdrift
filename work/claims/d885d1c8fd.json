@@ -1,0 +1,14 @@
+{
+  "claims": [
+    {"attribute": "ads", "value": "yes", "quote": "광고 포함", "applies_to": "product", "condition": "", "note": "This is a Google Play store-generated badge, not text written by the developer."},
+    {"attribute": "ads", "value": "none", "quote": "JUMP 이용권이면 광고 없음", "applies_to": "product", "condition": "Only with a purchased JUMP Pass.", "note": ""},
+    {"attribute": "languages", "value": "30", "quote": "STEAM 놀이학습. 30개국 언어로,", "applies_to": "product", "condition": "", "note": "The Korean says languages of 30 countries, read here as 30 languages."},
+    {"attribute": "languages", "value": "30", "quote": "음악과 함께 30개국 언어로 읽어 주는 이솝 우화 그림책.", "applies_to": "product", "condition": "Only the Story feature (Aesop picture books).", "note": "The Korean says languages of 30 countries, read here as 30 languages."},
+    {"attribute": "languages", "value": "30", "quote": "30개국 언어 지원", "applies_to": "product", "condition": "", "note": "The Korean says languages of 30 countries, read here as 30 languages."},
+    {"attribute": "languages", "value": "30", "quote": "레슨과 동화를 30개국 언어로 읽어 주고", "applies_to": "product", "condition": "Only the read-aloud narration of lessons and stories.", "note": "The Korean says languages of 30 countries, read here as 30 languages."},
+    {"attribute": "renewal", "value": "none", "quote": "자동 갱신 없이, 부모가 결정합니다", "applies_to": "product", "condition": "", "note": ""},
+    {"attribute": "renewal", "value": "none", "quote": "기간 만료 시 자동 해지, 다음 기간 원하실 때 재구매", "applies_to": "product", "condition": "", "note": ""},
+    {"attribute": "trial", "value": "7", "quote": "모든 기능 7일 무료로 먼저 경험하세요", "applies_to": "product", "condition": "", "note": ""},
+    {"attribute": "trial", "value": "7", "quote": "7일 무료.", "applies_to": "product", "condition": "", "note": ""}
+  ]
+}

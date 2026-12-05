@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "attribute": "trial",
+      "value": "7",
+      "quote": "7-day free trial",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "trial",
+      "value": "7",
+      "quote": "Free 7-day pass trial",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "30",
+      "quote": "30\nLanguages",
+      "applies_to": "product",
+      "condition": "",
+      "note": "Number and label are on separate lines of an in-page stats block."
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "51 languages, worldwide",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "51\nMultilingual Support",
+      "applies_to": "product",
+      "condition": "",
+      "note": "Number and label are on separate lines of a stat placed among customer reviews."
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "No Ads",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "Ad-free, safe learning",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "No ads, no junk.",
+      "applies_to": "product",
+      "condition": "",
+      "note": "This is a parent's customer review, not a statement by the company."
+    },
+    {
+      "attribute": "renewal",
+      "value": "auto",
+      "quote": "Your subscription begins. Cancel anytime up to 24 hours before",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    }
+  ]
+}

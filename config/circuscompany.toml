@@ -1,0 +1,87 @@
+# factdrift config for circuscompany's public pages (checked read-only).
+#
+# Each product lists the places a customer can read about it ("surfaces").
+# [product.facts] is the single source of truth for that product. It is left
+# empty here on purpose: only the product owner knows whether JUMP has ads or
+# whether the games site has a trial. With no facts set, factdrift compares
+# the surfaces with each other and asks the owner to decide where they disagree.
+
+[project]
+name = "circuscompany public pages"
+
+[[product]]
+id = "wagzak-jump"
+name = "WAGZAK JUMP"
+
+[product.facts]
+# ads = "none"         # set by the product owner, e.g. "none" or "yes"
+# trial = "7"          # days, or "none"
+# languages = "51"
+# renewal = "auto"     # "auto" or "none"
+
+[[product.surface]]
+url = "https://wagzak.io/en/jump"
+kind = "web"
+locale = "en"
+
+[[product.surface]]
+url = "https://wagzak.io/llms.txt"
+kind = "llms.txt"
+locale = "ko"
+
+[[product.surface]]
+url = "https://play.google.com/store/apps/details?id=com.wagzak.jump&hl=en"
+kind = "store"
+locale = "en"
+
+[[product.surface]]
+url = "https://play.google.com/store/apps/details?id=com.wagzak.jump&hl=ko"
+kind = "store"
+locale = "ko"
+
+[[product.surface]]
+url = "https://membership.wagzak.io/en"
+kind = "web"
+locale = "en"
+
+[[product]]
+id = "quiga-games"
+name = "QUIGA free games"
+
+[product.facts]
+
+[[product.surface]]
+url = "https://games.quiga.io/es"
+kind = "web"
+locale = "es"
+
+[[product.surface]]
+url = "https://games.quiga.io/en"
+kind = "web"
+locale = "en"
+
+[[product.surface]]
+url = "https://games.quiga.io/ja"
+kind = "web"
+locale = "ja"
+
+[[product]]
+id = "quiga-mbti"
+name = "QUIGA 128 (MBTI)"
+
+[product.facts]
+
+[[product.surface]]
+url = "https://mbti.quiga.io/en"
+kind = "web"
+locale = "en"
+
+[[product.surface]]
+url = "https://mbti.quiga.io/ja"
+kind = "web"
+locale = "ja"
+
+[[product.surface]]
+url = "https://mbti.quiga.io/ar"
+kind = "web"
+locale = "ar"

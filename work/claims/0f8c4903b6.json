@@ -1,0 +1,84 @@
+{
+  "claims": [
+    {
+      "attribute": "trial",
+      "value": "7",
+      "quote": "Inicia sesión y juega 7 días gratis.",
+      "applies_to": "product",
+      "condition": "",
+      "note": "Appears in a launch announcement banner; the FAQ on the same page says there is no trial."
+    },
+    {
+      "attribute": "trial",
+      "value": "none",
+      "quote": "Los juegos disponibles en quiga.io son gratis, sin pagos, suscripciones ni pruebas.",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "renewal",
+      "value": "none",
+      "quote": "Los juegos disponibles en quiga.io son gratis, sin pagos, suscripciones ni pruebas.",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "desde cualquier dispositivo y en 51 idiomas, sin descargas",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "51 idiomas, cambiables cuando quieras",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "Quiga admite 51 idiomas",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "yes",
+      "quote": "Un anuncio debajo de la pantalla del juego",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "yes",
+      "quote": "La publicidad es lo que mantiene gratis cada juego de aquí.",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "yes",
+      "quote": "Sí. Puede aparecer un anuncio en un espacio aparte, debajo de la pantalla del juego.",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "no hay anuncios de vídeo antes ni durante el juego, ni espacios patrocinados dentro de él",
+      "applies_to": "product",
+      "condition": "Only before or during a round and inside the game itself; a banner ad below the game screen is still shown.",
+      "note": ""
+    }
+  ]
+}

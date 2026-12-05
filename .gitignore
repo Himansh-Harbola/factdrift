@@ -1,0 +1,8 @@
+.cache/
+work/prompts/
+work/fix_prompts/
+work/rules_only_report/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

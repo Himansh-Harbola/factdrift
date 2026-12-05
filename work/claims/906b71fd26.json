@@ -1,0 +1,116 @@
+{
+  "claims": [
+    {
+      "attribute": "trial",
+      "value": "7",
+      "quote": "7-day free trial",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": "Site-wide header button on the WAGZAK membership page."
+    },
+    {
+      "attribute": "trial",
+      "value": "7",
+      "quote": "Free 7-day",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": "Shown with the WAGZAK Child Pass plans, which cover JUMP, ALL and Play passes."
+    },
+    {
+      "attribute": "trial",
+      "value": "7",
+      "quote": "7-day trial",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": "Generic checkout panel on the membership page."
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "Ad-free, safe learning: no harmful content.",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": "Listed as a WAGZAK Member Perk."
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "Ad & Harmful Content: ZERO",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "0\nAd-Free",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": "Number and label are on separate lines in the Child Pass panel."
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "Safe, ad-free play",
+      "applies_to": "other_product",
+      "condition": "",
+      "note": "Feature of the WAGZAK Play pass."
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "Ad-free learning time",
+      "applies_to": "unclear",
+      "condition": "",
+      "note": "Listed as a feature of the school group plans, which do not name a product."
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "safe, ad-free curriculum",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "30",
+      "quote": "30 languages, worldwide",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": "Listed as a WAGZAK Member Perk."
+    },
+    {
+      "attribute": "languages",
+      "value": "30",
+      "quote": "Supports 30 languages, letting kids learn in their native language globally.",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": "FAQ answer on the membership page; the list that follows names 29 languages."
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "51\nLang. Support",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": "Number and label are on separate lines of a membership stats block."
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "51\nLanguages",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": "Number and label are on separate lines in the Child Pass panel."
+    },
+    {
+      "attribute": "renewal",
+      "value": "auto",
+      "quote": "your paid plan starts automatically when the trial ends",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": ""
+    }
+  ]
+}

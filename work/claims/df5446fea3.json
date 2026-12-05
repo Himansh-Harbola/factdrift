@@ -1,0 +1,116 @@
+{
+  "claims": [
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "WAGZAK JUMP는 광고 없이 운영되며",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "3D·AR 놀이학습 앱. 광고 없음",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "以 3D 與 AR 邊玩邊學的 App，無廣告",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "WAGZAK JUMP 沒有廣告",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "trial",
+      "value": "7",
+      "quote": "7일 무료 체험을 제공합니다",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "trial",
+      "value": "7",
+      "quote": "광고 없음, 7일 무료 체험",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "trial",
+      "value": "7",
+      "quote": "와그작 점프 이용권(개인 · 학교). 7일 무료 체험",
+      "applies_to": "product",
+      "condition": "",
+      "note": "Stated for the WAGZAK JUMP pass (individual and school)."
+    },
+    {
+      "attribute": "trial",
+      "value": "7",
+      "quote": "無廣告，提供 7 天免費試用",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "trial",
+      "value": "7",
+      "quote": "WAGZAK JUMP 會員方案，適用於個人與學校，提供 7 天免費試用",
+      "applies_to": "product",
+      "condition": "",
+      "note": "Stated for the WAGZAK JUMP membership plans (individual and school)."
+    },
+    {
+      "attribute": "trial",
+      "value": "7",
+      "quote": "並提供 7 天免費試用",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "홈페이지는 51개 언어로 열립니다",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": "About the WAGZAK website, not the JUMP app."
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "자주 묻는 질문 36개. 51개 언어",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": "About the WAGZAK help center."
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "요루바어 (51개)",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": "List of supported languages in the operator section, about WAGZAK in general."
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "本網站提供 51 種語言",
+      "applies_to": "site_or_brand",
+      "condition": "",
+      "note": "About the WAGZAK website."
+    }
+  ]
+}

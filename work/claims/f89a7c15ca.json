@@ -1,0 +1,14 @@
+{
+  "claims": [
+    {"attribute": "ads", "value": "yes", "quote": "Contains ads", "applies_to": "product", "condition": "", "note": "This is a Google Play store-generated badge, not text written by the developer."},
+    {"attribute": "ads", "value": "none", "quote": "No ads with the JUMP Pass", "applies_to": "product", "condition": "Only with a purchased JUMP Pass.", "note": ""},
+    {"attribute": "languages", "value": "30", "quote": "STEAM play made with teachers' input, in 30 languages.", "applies_to": "product", "condition": "", "note": ""},
+    {"attribute": "languages", "value": "30", "quote": "Aesop picture books, read aloud with music in 30 languages.", "applies_to": "product", "condition": "Only the Story feature (Aesop picture books).", "note": ""},
+    {"attribute": "languages", "value": "30", "quote": "30 Languages Worldwide", "applies_to": "product", "condition": "", "note": ""},
+    {"attribute": "languages", "value": "30", "quote": "Lessons and stories are read aloud in 30 languages", "applies_to": "product", "condition": "Only the read-aloud narration of lessons and stories.", "note": ""},
+    {"attribute": "renewal", "value": "none", "quote": "No auto-renewal. You decide.", "applies_to": "product", "condition": "", "note": ""},
+    {"attribute": "renewal", "value": "none", "quote": "Expires automatically; purchase again when you're ready.", "applies_to": "product", "condition": "", "note": ""},
+    {"attribute": "trial", "value": "7", "quote": "Try all features free for 7 days before purchase", "applies_to": "product", "condition": "", "note": ""},
+    {"attribute": "trial", "value": "7", "quote": "7 days free.", "applies_to": "product", "condition": "", "note": ""}
+  ]
+}

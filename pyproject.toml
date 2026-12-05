@@ -1,0 +1,16 @@
+[project]
+name = "factdrift"
+version = "0.1.0"
+description = "Find facts that drift apart across a product's web pages, store listings and llms.txt, in any language."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+api = ["anthropic"]
+dev = ["pytest"]
+
+[project.scripts]
+factdrift = "factdrift.cli:main"
+
+[tool.setuptools]
+packages = ["factdrift"]

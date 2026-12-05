@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "attribute": "trial",
+      "value": "none",
+      "quote": "Every playable game on quiga.io is free, with no payment, subscription or trial period.",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "renewal",
+      "value": "none",
+      "quote": "Every playable game on quiga.io is free, with no payment, subscription or trial period.",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "on any device, in 51 languages — no download required",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "51 languages, switchable at any time",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "Quiga supports 51 languages",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "yes",
+      "quote": "One advertisement below the game screen",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "yes",
+      "quote": "Advertising is how every game here stays free.",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "yes",
+      "quote": "Yes. An advertisement may appear in a separate area below the game screen.",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "there are no video ads before or during a game, and no sponsored placements inside a game",
+      "applies_to": "product",
+      "condition": "Only before or during a round and inside the game itself; a banner ad below the game screen is still shown.",
+      "note": ""
+    }
+  ]
+}

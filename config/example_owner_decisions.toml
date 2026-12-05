@@ -1,0 +1,10 @@
+# EXAMPLE ONLY. These are not circuscompany's real decisions; nobody there has
+# confirmed them. They exist to show the second half of the loop: once an owner
+# writes down the true value, `factdrift fixes` drafts a corrected sentence for
+# every page that disagrees, in that page's language.
+
+[facts.quiga-games]
+trial = "7"        # suppose: logged-in players really do get 7 days free
+
+[facts.wagzak-jump]
+languages = "51"   # suppose: JUMP is in 51 languages and "30" is out of date

@@ -1,0 +1,28 @@
+{
+  "claims": [
+    {
+      "attribute": "ads",
+      "value": "yes",
+      "quote": "This site may carry advertising instead.",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "ads",
+      "value": "none",
+      "quote": "The games on quiga.io do not carry ads.",
+      "applies_to": "other_product",
+      "condition": "",
+      "note": ""
+    },
+    {
+      "attribute": "languages",
+      "value": "51",
+      "quote": "言語を選ぶ（51言語）",
+      "applies_to": "product",
+      "condition": "",
+      "note": ""
+    }
+  ]
+}
