@@ -14,7 +14,7 @@ I ran it on 11 public pages: WAGZAK JUMP's web page, llms.txt, both Play listing
 | 2 | The English, Japanese and Arabic MBTI pages tell browsers and screen readers they are Korean (`lang="ko"`) | mbti.quiga.io/en, /ja, /ar |
 | 3 | JUMP's web page and llms.txt say no ads; both Play listings carry the "Contains ads" label. The Play description says "No ads with the JUMP Pass", which no other page mentions | wagzak.io/en/jump, llms.txt, Play |
 | 4 | JUMP's own page says "30 Languages" in one block and "51 languages, worldwide" in another. Play says 30 | wagzak.io/en/jump, Play |
-| 5 | JUMP's web page says the subscription begins after the trial; the Play listing says "No auto-renewal" | wagzak.io/en/jump, Play |
+| 5 | JUMP's web page says the subscription begins after the trial; the Play listing says "No auto-renewal". This may differ by channel (in-app pass vs web subscription), but no page says so | wagzak.io/en/jump, Play |
 | 6 | To review, not a contradiction: the games pages promise no video ads during play and show one banner below the game. Both can be true | games.quiga.io |
 
 No facts file is set for circuscompany, because only the product owner knows which version is true. So factdrift compares the pages with each other and lists every disagreement for a decision.
@@ -34,7 +34,7 @@ fetch pages ──> visible text ──> claims ──> merge ──> compare �
 1. **Rules** (`factdrift/rules.py`) catch common phrasings in English, Korean, Spanish and Japanese ("No Ads", "광고 포함", "7 días gratis", "30 Languages"). They are free, fast and need no API key, so they run every time.
 2. **Claude** (`factdrift/llm.py`) reads the same page text with one prompt and a strict JSON schema. For each claim it also says what the claim is about (`applies_to`) and under what condition it holds.
 3. **The quote check.** Every claim Claude returns must quote the page character for character. A paraphrased or invented quote is rejected and listed in the report, not counted.
-4. **Scope.** Rules can't tell that "홈페이지는 51개 언어로 열립니다" is about the website rather than the JUMP app. Claude can, so a merged claim takes Claude's scope. On the first run this set aside 20 claims that rules alone would have miscounted, which would have made the language finding look stronger than it is.
+4. **Scope.** Rules can't tell that "홈페이지는 51개 언어로 열립니다" is about the website rather than the JUMP app. Claude can, so a merged claim takes Claude's scope. On the first run Claude set aside 20 claims as being about the whole site, a bundle or another product. The rules had matched 6 of them and would have counted them against the product.
 5. **Fixes.** Once an owner writes the true value into the facts file, `factdrift fixes` drafts a corrected sentence for each page that disagrees, in that page's language. Claims with a condition (for example "Aesop stories are read aloud in 30 languages") are left for a person, because they may be true even if the product-wide number differs.
 
 On the first run, rules and Claude agreed on 29 claims. Claude found 20 more that the rules had no pattern for (like "Un anuncio debajo de la pantalla del juego"). The rules found nothing Claude missed, and no Claude quote failed the check.

@@ -113,7 +113,7 @@ Claims found by both: 29. Rules only: 0. Claude only: 20.
 
 ## Set aside: claims about something else
 
-Claude judged these to be about the whole site, a bundle or another product, so they are not compared with the product's own claims. Rules alone would have counted them.
+Claude judged these to be about the whole site, a bundle or another product, so they are not compared with the product's own claims. 6 of the 20 were also matched by the rules, which on their own would have counted them against the product.
 
 - 51 languages, site_or_brand: "홈페이지는 51개 언어로 열립니다" on https://wagzak.io/llms.txt (About the WAGZAK website, not the JUMP app.) [rules+claude]
 - 51 languages, site_or_brand: "자주 묻는 질문 36개. 51개 언어" on https://wagzak.io/llms.txt (About the WAGZAK help center.) [claude]

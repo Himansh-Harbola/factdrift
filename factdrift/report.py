@@ -65,8 +65,10 @@ def write(findings: list[Finding], pages: list[dict], meta: dict, out_dir: Path)
     aside = meta.get("aside") or []
     if aside:
         L.append("## Set aside: claims about something else\n")
+        n_rules = sum("rules" in c.source for c in aside)
         L.append("Claude judged these to be about the whole site, a bundle or another product, so they are not "
-                 "compared with the product's own claims. Rules alone would have counted them.\n")
+                 f"compared with the product's own claims. {n_rules} of the {len(aside)} were also matched by the "
+                 "rules, which on their own would have counted them against the product.\n")
         for c in aside:
             note = c.extra.get("note", "")
             L.append(f"- {label(c.attribute, c.value)}, {c.extra.get('applies_to')}: \"{_md_escape(c.quote)}\" on {c.url}"

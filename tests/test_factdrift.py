@@ -143,4 +143,5 @@ def test_api_call_parses_json_and_handles_refusal():
     raw = llm._json_call(fake_client("end_turn", '{"claims": []}'), FAKE_ANTHROPIC, "s", "u", llm.CLAIMS_SCHEMA)
     assert raw == {"claims": []}
     raw = llm._json_call(fake_client("refusal", ""), FAKE_ANTHROPIC, "s", "u", llm.CLAIMS_SCHEMA)
-    assert raw == {"claims": []}
+    ok, bad = llm.validate(raw, "p", "u", "es", PAGE_TEXT, "claude")
+    assert not ok and "declined" in bad[0]["reason"]      # a refusal is reported, not read as "no claims"

@@ -97,6 +97,8 @@ def validate(raw: dict, product: str, url: str, locale: str, text: str,
              source: str) -> tuple[list[Claim], list[dict]]:
     """Schema-check and ground one page's answer. Returns (accepted, rejected)."""
     accepted, rejected = [], []
+    if isinstance(raw, dict) and raw.get("refused"):
+        return [], [{"reason": "Claude declined to answer for this page; check it by hand", "item": {}}]
     items = raw.get("claims") if isinstance(raw, dict) else None
     if not isinstance(items, list):
         return [], [{"reason": "answer is not {claims: [...]}", "item": raw}]
@@ -194,7 +196,8 @@ def _json_call(client, anthropic, system: str, user: str, schema: dict) -> dict:
     except anthropic.APIConnectionError:
         raise SystemExit("Could not reach the API.")
     if resp.stop_reason == "refusal":
-        return {"claims": []}
+        # Recorded, not treated as "no claims": a silent empty answer would hide drift.
+        return {"refused": True}
     if resp.stop_reason == "max_tokens":
         raise SystemExit("Answer was cut off (max_tokens); the page may be too long.")
     text = next(b.text for b in resp.content if b.type == "text")
